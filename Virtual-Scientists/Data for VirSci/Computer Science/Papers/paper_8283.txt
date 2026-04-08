@@ -1,0 +1,1 @@
+{'id': 434003, 'title': 'where is middleware?', 'authors': ('steve vinoski',), 'affiliations': ('-',), 'year': (2002,), 'publication_venue': ('IEEE Internet Computing',), 'paper_references': ('434004;1829997',), 'abstract': 'Middleware is everywhere, and this new column explores the challenges of integrating increasingly diverse and complex computing systems.  ', 'citation': 12}

@@ -1,0 +1,1 @@
+{'id': 1944338, 'title': 'the story of the teapot in dhtml', 'authors': ('brian beckman;erik meijer',), 'affiliations': ('microsoft;tudelft',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'It is easy to do amazing things, such as rendering the classic teapot in HTML and CSS.  ', 'citation': 1}

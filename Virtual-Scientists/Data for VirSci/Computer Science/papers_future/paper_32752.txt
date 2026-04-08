@@ -1,0 +1,1 @@
+{'id': 1634204, 'title': 'knowledge management-enabled application of the sustainability balanced scorecard', 'authors': ('jiani wu;hans-dietrich haasis',), 'affiliations': ('-;-',), 'year': (2011,), 'publication_venue': ("APPEEC '11 Proceedings of the 2011 Asia-Pacific Power and Energy Engineering Conference",), 'paper_references': (None,), 'abstract': 'NA  ', 'citation': 1}

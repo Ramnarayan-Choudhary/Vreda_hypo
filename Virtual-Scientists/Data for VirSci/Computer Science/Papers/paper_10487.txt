@@ -1,0 +1,1 @@
+{'id': 460758, 'title': 'lt codes', 'authors': ('michael luby',), 'affiliations': ('-',), 'year': (2002,), 'publication_venue': ("FOCS '02 Proceedings of the 43rd Symposium on Foundations of Computer Science",), 'paper_references': (None,), 'abstract': 'We introduce LT codes, the first rateless erasure codes that are very efficient as the data length grows.  ', 'citation': 262}

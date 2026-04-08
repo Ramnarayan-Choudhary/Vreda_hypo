@@ -1,0 +1,1 @@
+{'id': 1037540, 'title': 'virtualization with kvm', 'authors': ('irfan habib',), 'affiliations': ('-',), 'year': (2008,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Introducing KVM, an open-source hypervisor.  ', 'citation': 14}

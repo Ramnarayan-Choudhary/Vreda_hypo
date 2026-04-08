@@ -1,0 +1,1 @@
+{'id': 1925128, 'title': 'splinternet behind the great firewall of china', 'authors': ('daniel anderson',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Queue - Web Security',), 'paper_references': ('1015120;1467801;1729000;1852974',), 'abstract': 'Once China opened its door to the world, it could not close it again.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 2030286, 'title': 'from moocs to spocs', 'authors': ('armando fox',), 'affiliations': ('uc berkeley',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('326889',), 'abstract': 'Supplementing the classroom experience with small private online courses.  ', 'citation': 1}

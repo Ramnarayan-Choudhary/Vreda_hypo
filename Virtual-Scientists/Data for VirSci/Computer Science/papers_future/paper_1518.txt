@@ -1,0 +1,1 @@
+{'id': 1503778, 'title': 'surrounded by machines', 'authors': ('kenneth d. pimple',), 'affiliations': ('indiana university-bloomington',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('157696',), 'abstract': 'A chilling scenario portends a possible future.  ', 'citation': 1}

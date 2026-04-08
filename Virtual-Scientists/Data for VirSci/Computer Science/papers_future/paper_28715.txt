@@ -1,0 +1,1 @@
+{'id': 1621453, 'title': 'qt4 designer and eclipse', 'authors': ('pj radcliffe',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Develop GUIs quickly and easily.  ', 'citation': 1}

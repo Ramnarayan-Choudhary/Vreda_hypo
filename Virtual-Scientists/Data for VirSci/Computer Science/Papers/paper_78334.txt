@@ -1,0 +1,1 @@
+{'id': 1768439, 'title': 'a survey of clustering schemes for mobile ad hoc networks', 'authors': ('j. y. yu;p. h.j. chong',), 'affiliations': ('-;-',), 'year': (2005,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 104}

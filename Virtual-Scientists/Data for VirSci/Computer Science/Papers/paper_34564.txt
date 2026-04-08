@@ -1,0 +1,1 @@
+{'id': 840412, 'title': 'model-driven business transformation and the semantic web', 'authors': ('juhnyoung lee',), 'affiliations': ('-',), 'year': (2005,), 'publication_venue': ('Communications of the ACM - The semantic e-business vision',), 'paper_references': ('354597',), 'abstract': 'Coupling business and IT models provides a top-down business perspective.  ', 'citation': 16}

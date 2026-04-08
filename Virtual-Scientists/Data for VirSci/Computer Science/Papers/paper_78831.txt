@@ -1,0 +1,1 @@
+{'id': 1773662, 'title': 'improving amplify-and-forward relay networks: optimal power allocation versus selection', 'authors': ('y. zhao;r. adve;t. j. lim',), 'affiliations': ('-;-;-',), 'year': (2007,), 'publication_venue': ('IEEE Transactions on Wireless Communications',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 72}

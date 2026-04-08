@@ -1,0 +1,1 @@
+{'id': 438375, 'title': 'geolocation and assisted gps', 'authors': ('goran m. djuknic;robert e. richton',), 'affiliations': ('-;-',), 'year': (2001,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Assisted-GPS technology offers superior accuracy, availability, and coverage at a reasonable cost.  ', 'citation': 34}

@@ -1,0 +1,1 @@
+{'id': 414103, 'title': 'group dynamics and ubiquitous computing', 'authors': ('jonathan grudin',), 'affiliations': ('microsoft research, redmond, wa',), 'year': (2002,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('39630;232814;314013;912083;1134895;1134903',), 'abstract': 'From "Here and Now" to "Everywhere and Forever."  ', 'citation': 19}

@@ -1,0 +1,1 @@
+{'id': 1018639, 'title': 'toward a social semantic web', 'authors': ('alexander mikroyannidis',), 'affiliations': ('university of leeds',), 'year': (2007,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'The Semantic Web and Social Web are essentially compatible.  ', 'citation': 17}

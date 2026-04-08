@@ -1,0 +1,1 @@
+{'id': 949193, 'title': 'flow in games (and everything else)', 'authors': ('jenova chen',), 'affiliations': ('-',), 'year': (2007,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('819339',), 'abstract': 'A well-designed game transports its players to their personal Flow Zones, delivering genuine feelings of pleasure and happiness.  ', 'citation': 53}

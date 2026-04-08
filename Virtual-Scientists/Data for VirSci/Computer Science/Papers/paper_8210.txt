@@ -1,0 +1,1 @@
+{'id': 433358, 'title': "guest editors' introduction: context-aware computing", 'authors': ('gregory d. abowd;maria ebling;hans-werner gellersen;guerney hunt;hui lei',), 'affiliations': ('-;-;-;-;-',), 'year': (2002,), 'publication_venue': ('IEEE Pervasive Computing',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 14}

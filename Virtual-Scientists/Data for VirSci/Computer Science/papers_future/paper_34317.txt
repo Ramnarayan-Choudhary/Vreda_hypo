@@ -1,0 +1,1 @@
+{'id': 1641628, 'title': 'creating languages in racket', 'authors': ('matthew flatt',), 'affiliations': ('university of utah',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Sometimes you just have to make a better mousetrap.  ', 'citation': 3}

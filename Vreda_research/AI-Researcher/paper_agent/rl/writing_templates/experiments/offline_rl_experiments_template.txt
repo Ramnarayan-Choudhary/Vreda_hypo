@@ -1,0 +1,80 @@
+\section{Experiments}
+
+\subsection{Experimental Setup}
+
+\subsubsection{Environments and Datasets}
+We evaluate [method's name] on [number] environments from [benchmark suite]: [list environments]. For offline training, we use datasets collected by a [behavioral policy type] policy, resulting in approximately [N] transitions. We consider [number] dataset quality levels: \textit{random} (collected by a uniformly random policy), \textit{mixed} (collected by a mixture of random and trained policies), and \textit{medium} (collected by a partially trained policy with average normalized return of [X]\%).
+
+\subsubsection{Baselines}
+We compare [method's name] against the following offline RL algorithms:
+\begin{itemize}
+    \item \textbf{BC} (Behavioral Cloning): Supervised imitation of the behavioral policy.
+    \item \textbf{BCQ} \citep{fujimoto2019off}: Constrains the policy to stay close to the behavioral distribution using a VAE.
+    \item \textbf{CQL} \citep{kumar2020conservative}: Penalizes Q-values for out-of-distribution actions.
+    \item \textbf{IQL} \citep{kostrikov2021offline}: Avoids querying out-of-distribution actions via implicit Q-learning.
+    \item \textbf{TD3+BC} \citep{fujimoto2021minimalist}: Adds a behavioral cloning regularization term to TD3.
+    \item \textbf{DT} (Decision Transformer) \citep{chen2021decision}: Frames offline RL as sequence modeling with a causal Transformer.
+\end{itemize}
+
+\subsubsection{Implementation Details}
+We implement [method's name] in PyTorch. The actor and critic networks are [describe architecture, e.g., 3-layer MLPs with 256 hidden units and ReLU activations]. We train for [N] gradient steps with batch size [B] using Adam optimizer with learning rate [lr]. [Describe any specific hyperparameters: temperature, penalty weight, etc.]. We use [M] seeds and report the mean $\pm$ standard deviation of the normalized return after [K] evaluation episodes. Normalized return is computed as $(\text{return} - \text{random\_return}) / (\text{expert\_return} - \text{random\_return}) \times 100$.
+
+\subsection{Main Results}
+
+Table~\ref{tab:main_results} presents the normalized return of [method's name] and all baselines across environments and dataset types. [Method's name] achieves the best overall performance, with an average normalized return of [X]\%, compared to [X]\% for the strongest baseline ([baseline name]).
+
+\begin{table*}[htbp]
+    \centering
+    \caption{Normalized return (\%) on offline RL benchmarks. Results averaged over [M] seeds. Bold indicates best performance, underline indicates second best.}
+    \label{tab:main_results}
+    \resizebox{\textwidth}{!}{
+    \begin{tabular}{l|ccc|ccc|c}
+        \toprule
+        \multirow{2}{*}{Method} & \multicolumn{3}{c|}{[Env 1]} & \multicolumn{3}{c|}{[Env 2]} & \multirow{2}{*}{Avg.} \\
+         & Random & Mixed & Medium & Random & Mixed & Medium & \\
+        \midrule
+        BC        & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X] \\
+        BCQ       & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X] \\
+        CQL       & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X] \\
+        IQL       & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X] \\
+        TD3+BC    & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X] \\
+        DT        & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X]$\pm$[Y] & [X] \\
+        \midrule
+        \textbf{[Method's Name]} & \textbf{[X]$\pm$[Y]} & \textbf{[X]$\pm$[Y]} & \textbf{[X]$\pm$[Y]} & \textbf{[X]$\pm$[Y]} & \textbf{[X]$\pm$[Y]} & \textbf{[X]$\pm$[Y]} & \textbf{[X]} \\
+        \bottomrule
+    \end{tabular}}
+\end{table*}
+
+Key observations from Table~\ref{tab:main_results}: (1) [Method's name] consistently outperforms all baselines across [describe coverage]. (2) The improvement is most pronounced in the [random/mixed/medium] setting, where [explain why]. (3) Compared to the strongest conservative baseline (CQL), [method's name] achieves a [X]\% relative improvement, demonstrating the effectiveness of [key component].
+
+\subsection{Ablation Studies}
+
+\subsubsection{Impact of Key Components}
+To validate the contribution of each component in [method's name], we conduct an ablation study by removing or replacing [component 1], [component 2], and [component 3]. Results in Table~\ref{tab:ablation} show that [component 1] contributes [X]\% improvement on average, while [component 2] contributes [Y]\%. Removing both degrades performance to [Z]\%, suggesting that [insight about components].
+
+\begin{table}[h]
+    \centering
+    \caption{Ablation study on [Env] (Mixed). Avg. normalized return over [M] seeds.}
+    \label{tab:ablation}
+    \begin{tabular}{lcc}
+        \toprule
+        Variant & [Env 1] Mixed & [Env 2] Mixed \\
+        \midrule
+        Full [Method's Name]       & [X]$\pm$[Y] & [X]$\pm$[Y] \\
+        w/o [Component 1]          & [X]$\pm$[Y] & [X]$\pm$[Y] \\
+        w/o [Component 2]          & [X]$\pm$[Y] & [X]$\pm$[Y] \\
+        w/o [Component 1+2]        & [X]$\pm$[Y] & [X]$\pm$[Y] \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsubsection{Sensitivity to Hyperparameters}
+We analyze the sensitivity of [method's name] to [key hyperparameter, e.g., $\alpha$ penalty weight] across [range]. As shown in Figure~\ref{fig:sensitivity}, performance is [stable/robust] for [range], with a peak at [optimal value]. This suggests [practical insight about tuning].
+
+\subsection{Analysis}
+
+\subsubsection{Policy Constraint Visualization}
+To better understand how [method's name] constrains the policy, we visualize [description of visualization, e.g., the learned behavioral embedding space using t-SNE]. Figure~\ref{fig:tsne} shows that [observations about the representation structure], indicating that [method's name] successfully [achieves the intended behavior].
+
+\subsubsection{Training Dynamics}
+Figure~\ref{fig:training} shows the learning curves of [method's name] versus [comparison baselines] on [environment]. [Method's name] exhibits [faster/more stable convergence], reaching [X]\% normalized return by [N] gradient steps, compared to [comparison baseline's convergence behavior]. The [variance/stability] across seeds is also [describe].

@@ -1,0 +1,1 @@
+{'id': 1641616, 'title': 'better medicine through machine learning', 'authors': ('neil savage',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Computers that tease out patterns from clinical data could improve patient diagnosis and care.  ', 'citation': 5}

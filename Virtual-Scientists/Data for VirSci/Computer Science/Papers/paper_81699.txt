@@ -1,0 +1,1 @@
+{'id': 1831035, 'title': 'design methodologies for adaptive and multimedia networks', 'authors': ('z. j. haas',), 'affiliations': ('at&t bell laboratories',), 'year': (2001,), 'publication_venue': ('IEEE Communications Magazine',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 13}

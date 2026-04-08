@@ -1,0 +1,1 @@
+{'id': 719198, 'title': 'botnets: big and bigger', 'authors': ('bill mccarty',), 'affiliations': ('-',), 'year': (2003,), 'publication_venue': ('IEEE Security and Privacy',), 'paper_references': ('642030',), 'abstract': "This issue introduces the first of a regular series of articles based on the Honeynet Project and Honeynet Research Alliance's research.  ", 'citation': 16}

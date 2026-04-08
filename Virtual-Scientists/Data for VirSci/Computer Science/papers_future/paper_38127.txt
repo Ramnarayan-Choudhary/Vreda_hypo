@@ -1,0 +1,1 @@
+{'id': 1652617, 'title': "bufferbloat: what's wrong with the internet?", 'authors': ('cacm staff',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'A discussion with Vint Cerf, Van Jacobson, Nick Weaver, and Jim Gettys.  ', 'citation': 4}

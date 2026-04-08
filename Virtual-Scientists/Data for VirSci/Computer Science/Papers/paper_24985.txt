@@ -1,0 +1,1 @@
+{'id': 769155, 'title': 'distributed caching with memcached', 'authors': ('brad fitzpatrick',), 'affiliations': ('-',), 'year': (2004,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': "Speed up your database app with a simple, fast caching layer that uses your existing servers' spare memory.  ", 'citation': 54}

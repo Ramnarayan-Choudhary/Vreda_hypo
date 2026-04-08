@@ -1,0 +1,1 @@
+{'id': 1898192, 'title': 'weathering the unexpected', 'authors': ('kripa krishnan',), 'affiliations': ('google',), 'year': (2012,), 'publication_venue': ('Queue - File Systems',), 'paper_references': (None,), 'abstract': 'Failures happen, and resilience drills help organizations prepare for them.  ', 'citation': 1}

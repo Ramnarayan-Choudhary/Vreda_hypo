@@ -1,0 +1,1 @@
+{'id': 753240, 'title': 'teaching computer science through game design', 'authors': ('mark overmars',), 'affiliations': ('-',), 'year': (2004,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': "Users who can't code a single line can use Game Maker to build games and learn object-oriented design.  ", 'citation': 28}

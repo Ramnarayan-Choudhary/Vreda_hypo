@@ -1,0 +1,1 @@
+{'id': 1768530, 'title': 'a survey on power control issues in wireless sensor networks', 'authors': ('n. a. pantazis;d. d. vergados',), 'affiliations': ('-;-',), 'year': (2007,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 20}

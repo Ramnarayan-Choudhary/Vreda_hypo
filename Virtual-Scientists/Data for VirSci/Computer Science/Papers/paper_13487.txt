@@ -1,0 +1,1 @@
+{'id': 571831, 'title': "guest editors' introduction: bridging the semantic gap with computational media aesthetics", 'authors': ('chitra dorai;svetha venkatesh',), 'affiliations': ('-;-',), 'year': (2003,), 'publication_venue': ('IEEE MultiMedia',), 'paper_references': ('318785;435036',), 'abstract': 'First Page of the Article  ', 'citation': 11}

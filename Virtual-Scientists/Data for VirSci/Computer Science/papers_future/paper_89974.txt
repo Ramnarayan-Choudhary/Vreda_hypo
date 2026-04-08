@@ -1,0 +1,1 @@
+{'id': 2007908, 'title': 'barbarians at the gateways', 'authors': ('jacob loveless',), 'affiliations': ('lucera',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'A special section on high-frequency trading and exchange technology.  ', 'citation': 1}

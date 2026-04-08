@@ -1,0 +1,1 @@
+{'id': 1624812, 'title': 'csedweek takes hold', 'authors': ('samuel greengard',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Groups in more than 130 countries will participate in Computer Science Education Week this year.  ', 'citation': 1}

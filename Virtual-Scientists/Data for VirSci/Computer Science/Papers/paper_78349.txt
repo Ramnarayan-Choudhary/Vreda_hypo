@@ -1,0 +1,1 @@
+{'id': 1768494, 'title': 'a survey of covert channels and countermeasures in computer network protocols', 'authors': ('s. zander;g. armitage;p. branch',), 'affiliations': ('-;-;-',), 'year': (2007,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 18}

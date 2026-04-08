@@ -1,0 +1,1 @@
+{'id': 1586906, 'title': 'the elements of scrum', 'authors': ('chris sims;hillary louise johnson',), 'affiliations': ('-;-',), 'year': (2011,), 'publication_venue': ('The Elements of Scrum',), 'paper_references': (None,), 'abstract': 'A practical field guide to the practice of scrum, an agile software project management methodology.  ', 'citation': 1}

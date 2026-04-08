@@ -1,0 +1,1 @@
+{'id': 1503779, 'title': 'managing time', 'authors': ('peter j. denning',), 'affiliations': ('monterey, ca',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('406226;590642;1480914',), 'abstract': 'Professionals overwhelmed with information glut can find hope from new insights about time management.  ', 'citation': 1}

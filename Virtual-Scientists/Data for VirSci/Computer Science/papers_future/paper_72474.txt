@@ -1,0 +1,1 @@
+{'id': 1905884, 'title': 'it innovation for the bottom of the pyramid', 'authors': ('richard heeks',), 'affiliations': ('university of manchester, u.k.',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('1156238',), 'abstract': 'New ways to develop technologies for the emerging growth markets.  ', 'citation': 1}

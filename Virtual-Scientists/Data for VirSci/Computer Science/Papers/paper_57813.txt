@@ -1,0 +1,1 @@
+{'id': 1141503, 'title': 'arithmetic circuits: a chasm at depth four', 'authors': ('manindra agrawal;v. vinay',), 'affiliations': ('-;-',), 'year': (2008,), 'publication_venue': ("FOCS '08 Proceedings of the 2008 49th Annual IEEE Symposium on Foundations of Computer Science",), 'paper_references': (None,), 'abstract': 'N/A  ', 'citation': 25}

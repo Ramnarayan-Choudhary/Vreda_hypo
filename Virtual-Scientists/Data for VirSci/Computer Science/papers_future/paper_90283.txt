@@ -1,0 +1,1 @@
+{'id': 2011287, 'title': '20 obstacles to scalability', 'authors': ('sean hull',), 'affiliations': ('heavyweight internet group',), 'year': (2013,), 'publication_venue': ('Queue - Development',), 'paper_references': (None,), 'abstract': 'Watch out for these pitfalls that can prevent Web application scaling.  ', 'citation': 1}

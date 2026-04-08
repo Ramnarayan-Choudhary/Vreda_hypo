@@ -1,0 +1,1 @@
+{'id': 1634249, 'title': 'an efficient authentication mechanism for cognitive radio networks', 'authors': ('li zhu;huaqing mao',), 'affiliations': ('-;-',), 'year': (2011,), 'publication_venue': ("APPEEC '11 Proceedings of the 2011 Asia-Pacific Power and Energy Engineering Conference",), 'paper_references': (None,), 'abstract': 'NA  ', 'citation': 3}

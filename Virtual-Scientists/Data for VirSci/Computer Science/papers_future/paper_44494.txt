@@ -1,0 +1,1 @@
+{'id': 1701750, 'title': 'why linq matters: cloud composability guaranteed', 'authors': ('brian beckman',), 'affiliations': ('microsoft',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'The benefits of composability are becoming clear in software engineering.  ', 'citation': 1}

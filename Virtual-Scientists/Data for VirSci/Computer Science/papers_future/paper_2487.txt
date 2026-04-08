@@ -1,0 +1,1 @@
+{'id': 1526529, 'title': 'platform wars come to social media', 'authors': ('michael a. cusumano',), 'affiliations': ('mit sloan school of management and school of engineering',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'The world can absorb more social media sites, but how many?  ', 'citation': 4}

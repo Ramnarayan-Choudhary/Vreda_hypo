@@ -1,0 +1,1 @@
+{'id': 1037533, 'title': 'virtualbox: bits and bytes masquerading as machines', 'authors': ('jon watson',), 'affiliations': ('-',), 'year': (2008,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Reconfiguring your existing system to do something new is painful. Using VirtualBox is not.  ', 'citation': 14}

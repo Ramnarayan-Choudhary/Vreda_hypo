@@ -1,0 +1,1 @@
+{'id': 1851800, 'title': 'convergence of iterative waterfilling algorithm for gaussian interference channels', 'authors': ('k. w. shum;kin-kwong leung;chi wan sung',), 'affiliations': ('-;-;-',), 'year': (2007,), 'publication_venue': ('IEEE Journal on Selected Areas in Communications',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 18}

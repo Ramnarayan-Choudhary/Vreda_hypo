@@ -1,0 +1,1 @@
+{'id': 1177649, 'title': 'web 3.0 emerging', 'authors': ('jim hendler',), 'affiliations': ('rensselaer polytechnic institute',), 'year': (2009,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'While Web 3.0 technologies are difficult to define precisely, the outline of emerging applications has become clear over the past year.  ', 'citation': 13}

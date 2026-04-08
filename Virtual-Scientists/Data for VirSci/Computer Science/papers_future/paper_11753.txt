@@ -1,0 +1,1 @@
+{'id': 1572981, 'title': 'averting the next software crisis', 'authors': ('hans vandierendonck;tom mens',), 'affiliations': ('ghent university;university of mons',), 'year': (2011,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'For parallel programming to become mainstream, software engineering will need to help pave the way.  ', 'citation': 2}

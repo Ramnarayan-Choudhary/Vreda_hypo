@@ -1,0 +1,1 @@
+{'id': 865203, 'title': 'toward trustworthy software systems', 'authors': ('wilhelm hasselbring;ralf reussner',), 'affiliations': ('university of oldenburg;university of karlsruhe',), 'year': (2006,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': "TrustSoft's holistic approach to software trustworthiness looks beyond security.  ", 'citation': 19}

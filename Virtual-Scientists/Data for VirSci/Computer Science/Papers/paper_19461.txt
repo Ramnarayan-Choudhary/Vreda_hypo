@@ -1,0 +1,1 @@
+{'id': 722481, 'title': 'transactions and web services', 'authors': ('mark little',), 'affiliations': ('university of newcastle upon tyne, u.k.',), 'year': (2003,), 'publication_venue': ('Communications of the ACM - Service-oriented computing',), 'paper_references': ('32897;255190',), 'abstract': 'Helping to realize the full potential of e-commerce.  ', 'citation': 30}

@@ -1,0 +1,1 @@
+{'id': 1894064, 'title': 'resilience engineering: learning to embrace failure', 'authors': (None,), 'affiliations': (None,), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'A discussion with Jesse Robbins, Kripa Krishnan, John Allspaw, and Tom Limoncelli.  ', 'citation': 2}

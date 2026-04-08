@@ -1,0 +1,1 @@
+{'id': 1526534, 'title': 'successful strategies for ipv6 rollouts.: really.', 'authors': ('thomas a. limoncelli;vinton g. cerf',), 'affiliations': ('google, new york city;google',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Knowing where to begin is half the battle.  ', 'citation': 1}

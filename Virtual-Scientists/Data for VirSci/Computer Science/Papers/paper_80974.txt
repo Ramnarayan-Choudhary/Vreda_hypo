@@ -1,0 +1,1 @@
+{'id': 1811553, 'title': 'the condensed nearest neighbor rule (corresp.)', 'authors': ('p. hart',), 'affiliations': ('-',), 'year': (2006,), 'publication_venue': ('IEEE Transactions on Information Theory',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 92}

@@ -1,0 +1,1 @@
+{'id': 1783866, 'title': 'asymptotic behavior of average lp -discrepancies', 'authors': ('aicke hinrichs;heidi weyhausen',), 'affiliations': ('-;-',), 'year': (2012,), 'publication_venue': ('Journal of Complexity',), 'paper_references': ('395135;772137;1629211;1652470',), 'abstract': 'We investigate the limit behavior of the average L"p-B-discrepancy for 0  ', 'citation': 1}

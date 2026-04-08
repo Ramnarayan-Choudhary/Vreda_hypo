@@ -1,0 +1,1 @@
+{'id': 1478155, 'title': "don't bring me a good idea", 'authors': ('phillip g. armour',), 'affiliations': ('corvus international inc., deer park, il',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('56454',), 'abstract': 'How to sell process changes.  ', 'citation': 2}

@@ -1,0 +1,1 @@
+{'id': 1768567, 'title': 'data-aggregation techniques in sensor networks: a survey', 'authors': ('r. rajagopalan;p. k. varshney',), 'affiliations': ('-;-',), 'year': (2006,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 49}

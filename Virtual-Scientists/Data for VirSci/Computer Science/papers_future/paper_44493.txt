@@ -1,0 +1,1 @@
+{'id': 1701749, 'title': 'is human mobility tracking a good idea?', 'authors': ('daniel soper',), 'affiliations': ('california state university, fullerton',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('755708;1541731',), 'abstract': 'Considering the trade-offs associated with human mobility tracking.  ', 'citation': 3}

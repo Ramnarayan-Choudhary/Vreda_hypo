@@ -1,0 +1,1 @@
+{'id': 1944329, 'title': 'rise of the swarm', 'authors': ('gregory mone',), 'affiliations': ('boston, ma',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('294103',), 'abstract': 'Guided by collective intelligence, teams of small, simple robots could soon accomplish amazing feats.  ', 'citation': 1}

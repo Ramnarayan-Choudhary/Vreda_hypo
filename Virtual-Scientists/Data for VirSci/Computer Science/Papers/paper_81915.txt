@@ -1,0 +1,1 @@
+{'id': 1833165, 'title': 'simulation scalability issues in wireless sensor networks', 'authors': ('e. egea-lopez;j. vales-alonso;a. martinez-sala;p. pavon-mario;j. garcia-haro',), 'affiliations': ('-;-;-;-;-',), 'year': (2006,), 'publication_venue': ('IEEE Communications Magazine',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 18}

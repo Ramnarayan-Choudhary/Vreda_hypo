@@ -1,0 +1,1 @@
+{'id': 1832937, 'title': 'cheetah: circuit-switched high-speed end-to-end transport architecture testbed', 'authors': ('xuan zheng;m. veeraraghavan;n. s.v. rao;qishi wu;mengxia zhu',), 'affiliations': ('-;-;-;-;-',), 'year': (2005,), 'publication_venue': ('IEEE Communications Magazine',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 11}

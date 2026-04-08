@@ -1,0 +1,1 @@
+{'id': 1746796, 'title': 'idempotence is not a medical condition', 'authors': ('pat helland',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Queue - Processors',), 'paper_references': ('402330',), 'abstract': 'An essential property for reliable systems  ', 'citation': 2}

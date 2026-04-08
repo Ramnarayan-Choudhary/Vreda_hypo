@@ -1,0 +1,1 @@
+{'id': 1586154, 'title': 'remaking american medicine', 'authors': ('neil savage',), 'affiliations': ('lowell, ma',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Developing an IT ecosystem for health could improve---and transform---the practice of medicine.  ', 'citation': 1}

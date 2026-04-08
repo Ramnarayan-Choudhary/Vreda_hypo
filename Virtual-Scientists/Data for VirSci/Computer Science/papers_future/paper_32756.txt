@@ -1,0 +1,1 @@
+{'id': 1634685, 'title': 'virtual power plant (vpp), definition, concept, components and types', 'authors': ('h. saboori;m. mohammadi;r. taghe',), 'affiliations': ('-;-;-',), 'year': (2011,), 'publication_venue': ("APPEEC '11 Proceedings of the 2011 Asia-Pacific Power and Energy Engineering Conference",), 'paper_references': (None,), 'abstract': 'NA  ', 'citation': 1}

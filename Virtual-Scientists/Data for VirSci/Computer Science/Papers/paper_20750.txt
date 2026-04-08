@@ -1,0 +1,1 @@
+{'id': 730791, 'title': 'pervasive healthcare', 'authors': ('upkar varshney',), 'affiliations': ('-',), 'year': (2003,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Wireless technologies can reduce medical costs and improve quality of service.  ', 'citation': 28}

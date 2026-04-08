@@ -1,0 +1,1 @@
+{'id': 438388, 'title': 'weaving together requirements and architectures', 'authors': ('bashar nuseibeh',), 'affiliations': ('-',), 'year': (2001,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Twin Peaks intertwines software requirements and architectures to achieve incremental development and speedy delivery.  ', 'citation': 83}

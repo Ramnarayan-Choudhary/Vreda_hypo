@@ -1,0 +1,1 @@
+{'id': 1631978, 'title': 'knowledge representation and reasoning for intelligent software systems', 'authors': ('emil vassev;mike hinchey',), 'affiliations': ('lero;lero',), 'year': (2011,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'A successful intelligent software system employs its knowledge to become more self-aware.  ', 'citation': 1}

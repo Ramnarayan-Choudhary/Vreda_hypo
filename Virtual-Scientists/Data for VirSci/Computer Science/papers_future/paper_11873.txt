@@ -1,0 +1,1 @@
+{'id': 1573171, 'title': "supercomputing's exaflop target", 'authors': ('tom geller',), 'affiliations': ('oberlin, oh',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': "The twin challenges of parallelism and energy consumption are enlivening supercomputers' progress.  ", 'citation': 1}

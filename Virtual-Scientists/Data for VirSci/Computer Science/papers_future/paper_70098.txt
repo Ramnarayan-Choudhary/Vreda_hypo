@@ -1,0 +1,1 @@
+{'id': 1892747, 'title': 'are we making real progress in computer vision today?', 'authors': ('peter meer',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Image and Vision Computing',), 'paper_references': (None,), 'abstract': 'This paper presents an opinion on research progress in computer vision.  ', 'citation': 1}

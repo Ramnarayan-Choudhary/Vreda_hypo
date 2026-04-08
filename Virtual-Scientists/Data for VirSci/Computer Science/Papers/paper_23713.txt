@@ -1,0 +1,1 @@
+{'id': 757776, 'title': 'gnu radio: tools for exploring the radio frequency spectrum', 'authors': ('eric blossom',), 'affiliations': ('-',), 'year': (2004,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Listen to ham, shortwave, AM and FM, and even watchHDTV and invent new communications modes, all on thesame hardware.  ', 'citation': 12}

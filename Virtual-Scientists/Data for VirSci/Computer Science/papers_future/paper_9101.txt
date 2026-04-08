@@ -1,0 +1,1 @@
+{'id': 1562408, 'title': "microsoft's protocol documentation program: interoperability testing at scale", 'authors': ('cacm staff',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'A discussion with Nico Kicillof, Wolfgang Grieskamp, and Bob Binder.  ', 'citation': 1}

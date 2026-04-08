@@ -1,0 +1,1 @@
+{'id': 1503750, 'title': 'from science to engineering', 'authors': ('mark guzdial',), 'affiliations': ('georgia institute of technology in atlanta, ga',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('319245;402185;791018;1695552',), 'abstract': 'Exploring the dual nature of computing education research.  ', 'citation': 5}

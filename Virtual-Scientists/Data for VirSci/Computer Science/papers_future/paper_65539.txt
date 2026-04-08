@@ -1,0 +1,1 @@
+{'id': 1875335, 'title': "volume and diameter of a graph and ollivier's ricci curvature", 'authors': ('seong-hun paeng',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('European Journal of Combinatorics',), 'paper_references': (None,), 'abstract': "We obtain upper bounds of diameter and volume for finite graphs by Ollivier's Ricci curvature.  ", 'citation': 1}

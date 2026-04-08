@@ -1,0 +1,1 @@
+{'id': 1503271, 'title': 'the need for video in scientific communication', 'authors': ('jonas löwgren',), 'affiliations': ('malmö university',), 'year': (2011,), 'publication_venue': ('interactions',), 'paper_references': (None,), 'abstract': '"The ground was shaking as the vehicle walked past me."  ', 'citation': 1}

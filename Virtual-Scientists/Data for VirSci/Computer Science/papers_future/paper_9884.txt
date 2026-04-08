@@ -1,0 +1,1 @@
+{'id': 1564443, 'title': 'mobile application development: web vs. native', 'authors': ('andre charland;brian leroux',), 'affiliations': ('nitobi;nitobi',), 'year': (2011,), 'publication_venue': ('Queue - Data',), 'paper_references': (None,), 'abstract': 'Web apps are cheaper to develop and deploy than native apps, but can they match the native user experience?  ', 'citation': 1}

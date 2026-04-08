@@ -1,0 +1,1 @@
+{'id': 1661225, 'title': 'exact and approximate area-proportional circular venn and euler diagrams', 'authors': ('leland wilkinson',), 'affiliations': ('systat software, inc., chicago',), 'year': (2012,), 'publication_venue': ('IEEE Transactions on Visualization and Computer Graphics',), 'paper_references': (None,), 'abstract': 'HASH(0x37fdb20)  ', 'citation': 2}

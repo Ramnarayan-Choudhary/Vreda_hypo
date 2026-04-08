@@ -1,0 +1,91 @@
+\section{Method}
+
+\subsection{Problem Formulation}
+We consider the offline reinforcement learning setting where an agent learns a policy $\pi: \mathcal{S} \to \Delta(\mathcal{A})$ from a fixed dataset $\mathcal{D} = \{(s_t, a_t, r_t, s_{t+1})\}$ without further environment interaction. The dataset is collected by an unknown behavioral policy $\pi_\beta$. The goal is to find a policy $\pi^*$ that maximizes the expected cumulative discounted return $J(\pi) = \mathbb{E}_{\pi}\left[\sum_{t=0}^{T} \gamma^t r_t\right]$.
+
+The central challenge is the \textit{distribution shift} problem: the learned policy may query state-action pairs outside the support of $\mathcal{D}$, where the Q-function estimates are unreliable.
+
+\subsection{Background}
+
+\subsubsection{Conservative Q-Learning (CQL)}
+CQL \citep{kumar2020conservative} addresses distribution shift by augmenting the standard Bellman loss with a conservative penalty:
+\begin{equation}
+    \mathcal{L}_{\text{CQL}}(Q) = \mathbb{E}_{s,a \sim \mathcal{D}}\left[Q(s,a)\right] - \alpha \cdot \mathbb{E}_{s \sim \mathcal{D}, a \sim \mu(a|s)}\left[Q(s,a)\right] + \frac{1}{2}\mathcal{L}_{\text{Bellman}}(Q)
+    \label{eq:cql}
+\end{equation}
+where $\mu$ is typically a uniform or softmax distribution over actions, and $\alpha > 0$ controls the conservatism. While effective, CQL's hard constraint on Q-values can be overly conservative in sparse-data regions.
+
+\subsection{[Method's Name]}
+
+\subsubsection{Overview}
+[Method's name] introduces [key innovation] to address [specific limitation of prior work]. The core idea is [describe the main concept in 1-2 sentences]. Our approach consists of [number] components: (1) [component 1 name]: [brief description]; (2) [component 2 name]: [brief description]; and (3) [component 3 name]: [brief description].
+
+\subsubsection{[Key Component 1]}
+Formally, let [define notation]. We define [component 1] as:
+\begin{equation}
+    \mathcal{L}_{\text{[comp1]}} = [equation]
+    \label{eq:comp1}
+\end{equation}
+where [explain each term in the equation]. Intuitively, this loss [explain the effect: "encourages the policy to...", "penalizes...", "aligns..."].
+
+\subsubsection{[Key Component 2]}
+Building on [component 1], we further introduce [component 2] to [address additional challenge]:
+\begin{equation}
+    [equation for component 2]
+    \label{eq:comp2}
+\end{equation}
+The key insight is that [explain the intuition]. Unlike [related approach from prior work], our formulation [describe the distinction and why it's better].
+
+\subsubsection{Combined Objective}
+The full training objective of [method's name] is:
+\begin{equation}
+    \mathcal{L} = \mathcal{L}_{\text{critic}} + \lambda_1 \mathcal{L}_{\text{[comp1]}} + \lambda_2 \mathcal{L}_{\text{[comp2]}}
+    \label{eq:total}
+\end{equation}
+where $\lambda_1, \lambda_2 > 0$ are weighting hyperparameters. The critic loss $\mathcal{L}_{\text{critic}}$ follows standard TD learning:
+\begin{equation}
+    \mathcal{L}_{\text{critic}} = \mathbb{E}_{(s,a,r,s') \sim \mathcal{D}}\left[\left(Q(s,a) - (r + \gamma \max_{a'} Q_{\text{target}}(s',a'))\right)^2\right]
+    \label{eq:critic}
+\end{equation}
+
+\subsubsection{Policy Extraction}
+Given the learned Q-function, the policy is extracted via [describe policy extraction method: argmax, soft update, or constrained optimization]:
+\begin{equation}
+    \pi(a|s) = [policy equation]
+    \label{eq:policy}
+\end{equation}
+This ensures [describe what this achieves, e.g., "the policy stays within the behavioral support while maximizing the conservative Q-estimate"].
+
+\subsection{Theoretical Analysis}
+
+\begin{theorem}[Policy Improvement Guarantee]
+Under [assumptions], [method's name] satisfies the following policy improvement bound:
+\begin{equation}
+    J(\pi_{\text{[method]}} ) \geq J(\pi_\beta) - [error term]
+\end{equation}
+where [define terms in the bound]. This implies that [interpret the result: "as long as ... the policy will improve over the behavioral policy"].
+\end{theorem}
+
+\begin{proof}
+[Outline key steps of the proof or defer to appendix.]
+\end{proof}
+
+\subsection{Algorithm}
+\begin{algorithm}[H]
+\caption{[Method's Name] Training}
+\label{alg:method}
+\begin{algorithmic}[1]
+    \REQUIRE Offline dataset $\mathcal{D}$, hyperparameters $\lambda_1, \lambda_2, \alpha$
+    \STATE Initialize Q-network $Q_\theta$, policy network $\pi_\phi$, target network $Q_{\bar{\theta}}$
+    \FOR{each gradient step $t = 1, \ldots, N$}
+        \STATE Sample mini-batch $\mathcal{B} \sim \mathcal{D}$
+        \STATE Compute $\mathcal{L}_{\text{critic}}$ via Equation~\ref{eq:critic}
+        \STATE Compute $\mathcal{L}_{\text{[comp1]}}$ via Equation~\ref{eq:comp1}
+        \STATE Compute $\mathcal{L}_{\text{[comp2]}}$ via Equation~\ref{eq:comp2}
+        \STATE Update $\theta \leftarrow \theta - \nabla_\theta (\mathcal{L}_{\text{critic}} + \lambda_1 \mathcal{L}_{\text{[comp1]}} + \lambda_2 \mathcal{L}_{\text{[comp2]}})$
+        \STATE Update policy $\phi \leftarrow \phi - \nabla_\phi \mathcal{L}_{\text{actor}}$
+        \STATE Soft-update target: $\bar{\theta} \leftarrow \tau \theta + (1-\tau)\bar{\theta}$
+    \ENDFOR
+    \RETURN $\pi_\phi$
+\end{algorithmic}
+\end{algorithm}

@@ -1,0 +1,1 @@
+{'id': 1967064, 'title': "fabric: a system administrator's best friend", 'authors': ('adrian hannah',), 'affiliations': ('-',), 'year': (2013,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'No sysadmin should be unaware of this tool for managing machines simultaneously.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 1680741, 'title': 'behavior of various complexity functions', 'authors': ('teturo kamae',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Theoretical Computer Science',), 'paper_references': ('872119;895243',), 'abstract': 'For a nonempty closed set @W@?A^N with 2@?#A  ', 'citation': 1}

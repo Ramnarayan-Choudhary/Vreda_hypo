@@ -1,0 +1,1 @@
+{'id': 753236, 'title': 'enabling ubiquitous sensing with rfid', 'authors': ('roy want',), 'affiliations': ('-',), 'year': (2004,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'In the near future, RFID tags will be widely used as environmental sensors.  ', 'citation': 40}

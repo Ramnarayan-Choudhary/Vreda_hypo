@@ -1,0 +1,1 @@
+{'id': 1766479, 'title': 'business models for strategy and innovation', 'authors': ('mari sako',), 'affiliations': ('university of oxford, u.k.',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'While often ambiguously defined, business models are central to innovation.  ', 'citation': 1}

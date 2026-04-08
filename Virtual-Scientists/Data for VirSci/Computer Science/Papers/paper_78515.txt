@@ -1,0 +1,1 @@
+{'id': 1769736, 'title': 'two-hop-relay architecture for next-generation wwan/wlan integration', 'authors': ('hung-yu wei;r. d. gitlin',), 'affiliations': ('columbia university;-',), 'year': (2004,), 'publication_venue': ('IEEE Wireless Communications',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 17}

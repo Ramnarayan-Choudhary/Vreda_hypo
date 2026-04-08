@@ -1,0 +1,1 @@
+{'id': 1905900, 'title': 'alan turing remembered', 'authors': ('william newman',), 'affiliations': ('university college, london, u.k.',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'A unique firsthand account of formative experiences with Alan Turing.  ', 'citation': 1}

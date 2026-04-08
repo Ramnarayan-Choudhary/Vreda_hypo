@@ -1,0 +1,1 @@
+{'id': 1562407, 'title': 'dsl for the uninitiated', 'authors': ('debasish ghosh',), 'affiliations': ('anshinsoft',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('643830;1261774;1428684;1562002',), 'abstract': 'Domain-specific languages bridge the semantic gap in programming.  ', 'citation': 1}

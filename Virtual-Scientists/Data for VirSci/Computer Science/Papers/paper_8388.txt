@@ -1,0 +1,1 @@
+{'id': 435085, 'title': 'mpeg-7: overview of mpeg-7 description tools, part 2', 'authors': ('ieee multimedia',), 'affiliations': ('-',), 'year': (2002,), 'publication_venue': ('IEEE MultiMedia',), 'paper_references': ('397804;645687',), 'abstract': 'First Page of the Article  ', 'citation': 28}

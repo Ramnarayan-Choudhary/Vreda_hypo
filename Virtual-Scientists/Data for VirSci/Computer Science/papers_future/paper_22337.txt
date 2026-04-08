@@ -1,0 +1,1 @@
+{'id': 1604204, 'title': 'java security architecture revisited', 'authors': ('li gong',), 'affiliations': ('mozilla online ltd.',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('315363;425169;440074',), 'abstract': 'Difficult technical problems and tough business challenges.  ', 'citation': 1}

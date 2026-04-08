@@ -1,0 +1,1 @@
+{'id': 1959172, 'title': 'discrimination in online ad delivery', 'authors': ('latanya sweeney',), 'affiliations': ('harvard university',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('938687',), 'abstract': 'Google ads, black names and white names, racial discrimination, and click advertising.  ', 'citation': 1}

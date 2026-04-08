@@ -1,0 +1,1 @@
+{'id': 452566, 'title': 'automatic qos control', 'authors': ('daniel a. menascé',), 'affiliations': ('-',), 'year': (2003,), 'publication_venue': ('IEEE Internet Computing',), 'paper_references': ('341938;389790;393916;434017;434031;663055;725109',), 'abstract': "Performance models provide one way to assess an e-commerce site's performance, and hence, its QoS.  ", 'citation': 13}

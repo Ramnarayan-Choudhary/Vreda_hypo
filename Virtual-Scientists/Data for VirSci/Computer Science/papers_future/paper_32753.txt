@@ -1,0 +1,1 @@
+{'id': 1634247, 'title': 'an augmented naive bayesian power network fault diagnosis method based on data mining', 'authors': ('qianwen nie;youyuan wang',), 'affiliations': ('-;-',), 'year': (2011,), 'publication_venue': ("APPEEC '11 Proceedings of the 2011 Asia-Pacific Power and Energy Engineering Conference",), 'paper_references': (None,), 'abstract': 'NA  ', 'citation': 1}

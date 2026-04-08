@@ -1,0 +1,14 @@
+[
+  {
+    "target": "dynamic_dd71b295",
+    "instance_id": "dynamic_dd71b295",
+    "authors": [
+      "AI-Researcher"
+    ],
+    "year": 2025,
+    "url": "",
+    "task1": "I have some reference papers, please implement the following idea with these papers:\n\nThe proposed model focuses on discrete representation learning for tasks such as image generation, depth estimation, colorization, and segmentation using the proposed approach integrated into architectures like autoregressive transformers.\n...\nCore Techniques:\nSimplified Quantization: Use a simplified quantization approach utilizing scalar quantization instead of VQ.\nDimensionality Projection: Define a function to project the encoder output to a manageable dimensionality (typically between 3 to 10).\nGradient Propagation: Implement the Straight-Through Estimator (STE) for gradient propagation through the quantization operation.\nTechnical Components:\nBounding Function: This compresses data dimensionality and confines values to a desired range. Use a function like \\(f(z) = \\left\\lfloor \\frac{L}{2} \\right\\rfloor \\tanh(z)\\) to project the data, where \\(L\\) is the number of quantization levels.\nQuantization process: Round each bounded dimension to its nearest integer to yield the quantized output.\nLoss function: Operate under a reconstruction loss paradigm typical in VAEs to optimize the proposed model parameters.\nImplementation Details:\nKey Parameters:\nNumber of dimensions \\(d\\) and levels \\(L\\) per dimension should be defined based on the codebook size you aim to replicate (e.g., set \\(L_i \\geq 5\\) for all \\(i\\)).\nInput/Output Specifications:\nThe input to the bounding function will be the output from the final encoder layer; the output after quantization will be in the format \\(\\hat{z}\\), with shape matching the original \\(z\\).\nConstraints:\nEnsure all inputs are preprocessed adequately to be within the functioning range of the bounding function.\nStep-by-Step Integration:\nStep 1: Train a standard VAE model and obtain its encoder output \\(z\\).\nStep 2: Apply the bounding function \\(f\\) on \\(z\\) to limit the output dimensions to usable values.\nStep 3: Quantize the resultant bounded \\(z\\) u",
+    "task2": "",
+    "source_papers": []
+  }
+]

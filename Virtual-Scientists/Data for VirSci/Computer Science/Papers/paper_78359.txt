@@ -1,0 +1,1 @@
+{'id': 1768531, 'title': 'a survey of security issues in mobile ad hoc and sensor networks', 'authors': ('d. djenouri;l. khelladi;a. n. badache',), 'affiliations': ('-;-;-',), 'year': (2005,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 42}

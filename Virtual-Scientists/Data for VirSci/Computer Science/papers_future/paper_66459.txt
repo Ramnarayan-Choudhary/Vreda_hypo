@@ -1,0 +1,1 @@
+{'id': 1878511, 'title': 'toward higher precision', 'authors': ('rick ratzel;rodney greenstreet',), 'affiliations': ('national instruments, austin, texas;national instruments',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'An introduction to PTP and its significance to NTP practitioners.  ', 'citation': 2}

@@ -1,0 +1,1 @@
+{'id': 1369754, 'title': 'why cloud computing will never be free', 'authors': ('dave durkee',), 'affiliations': ('enki, mountain view, ca and netsuite.com',), 'year': (2010,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('818983',), 'abstract': 'The competition among cloud providers may drive prices downward, but at what cost?  ', 'citation': 14}

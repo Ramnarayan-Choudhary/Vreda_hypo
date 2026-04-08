@@ -1,0 +1,1 @@
+{'id': 390316, 'title': 'self-similar network traffic and performance evaluation', 'authors': ('kihong park;walter willinger',), 'affiliations': ('-;-',), 'year': (2000,), 'publication_venue': ('Self-Similar Network Traffic and Performance Evaluation',), 'paper_references': (None,), 'abstract': 'From the Book:PREFACE  ', 'citation': 202}

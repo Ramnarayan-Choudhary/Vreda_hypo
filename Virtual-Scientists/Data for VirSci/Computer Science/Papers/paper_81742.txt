@@ -1,0 +1,1 @@
+{'id': 1831200, 'title': 'rsvp: a new resource reservation protocol', 'authors': ('lixia zhang;s. deering;d. estrin;s. shenker;d. zappala',), 'affiliations': ('-;-;-;-;-',), 'year': (2002,), 'publication_venue': ('IEEE Communications Magazine - Part Anniversary',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 11}

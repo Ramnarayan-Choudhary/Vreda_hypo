@@ -1,0 +1,1 @@
+{'id': 438472, 'title': 'agile software development: the business of innovation', 'authors': ('jim highsmith;alistair cockburn',), 'affiliations': ('-;-',), 'year': (2001,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Agile development combines creative teamwork with an intense focus on effectiveness and maneuverability.  ', 'citation': 74}

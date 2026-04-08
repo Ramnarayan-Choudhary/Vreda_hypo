@@ -1,0 +1,1 @@
+{'id': 1503755, 'title': 'finding usability bugs with automated tests', 'authors': ('julian harty',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Automated usability tests can be valuable companions to in-person tests.  ', 'citation': 3}

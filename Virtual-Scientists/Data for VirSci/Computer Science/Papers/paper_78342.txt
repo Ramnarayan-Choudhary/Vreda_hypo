@@ -1,0 +1,1 @@
+{'id': 1768464, 'title': 'routing in intermittently connected mobile ad hoc networks and delay tolerant networks: overview and challenges', 'authors': ('zhensheng zhang',), 'affiliations': ('-',), 'year': (2006,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 98}

@@ -1,0 +1,1 @@
+{'id': 414102, 'title': 'anytime/anyplace computing and the future of knowledge work', 'authors': ('gordon b. davis',), 'affiliations': ('university of minnesota',), 'year': (2002,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('421353',), 'abstract': 'Considering the implications and consequences of the always-connected lifestyle.  ', 'citation': 26}

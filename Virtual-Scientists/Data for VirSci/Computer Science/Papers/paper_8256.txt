@@ -1,0 +1,1 @@
+{'id': 433941, 'title': 'lessons from giant-scale services', 'authors': ('eric a. brewer',), 'affiliations': ('-',), 'year': (2001,), 'publication_venue': ('IEEE Internet Computing',), 'paper_references': ('239969;286466;287647;979681',), 'abstract': 'Giant Web services require new tools and methods for issues of scale, availability, and evolution.  ', 'citation': 68}

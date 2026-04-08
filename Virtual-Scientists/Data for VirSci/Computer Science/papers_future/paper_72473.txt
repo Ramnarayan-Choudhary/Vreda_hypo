@@ -1,0 +1,1 @@
+{'id': 1905883, 'title': 'in the year of disruptive education', 'authors': ('paul hyman',), 'affiliations': ('great neck, ny',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'As college tuitions soar, various online models vie to educate college students worldwide---at no cost.  ', 'citation': 5}

@@ -1,0 +1,1 @@
+{'id': 1898183, 'title': 'introducing vagrant', 'authors': ('jay palat',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Manage multiple development environments easily using Vagrant.  ', 'citation': 1}

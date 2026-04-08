@@ -1,0 +1,1 @@
+{'id': 1768465, 'title': 'a review of mobility support paradigms for the internet', 'authors': ('deguang le;xiaoming fu;dieter hogrefe',), 'affiliations': ('-;-;-',), 'year': (2006,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 24}

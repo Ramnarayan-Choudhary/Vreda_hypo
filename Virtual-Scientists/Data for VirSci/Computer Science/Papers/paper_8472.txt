@@ -1,0 +1,1 @@
+{'id': 438231, 'title': 'denial-of-service attacks rip the internet', 'authors': ('lee garber',), 'affiliations': ('-',), 'year': (2000,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 55}

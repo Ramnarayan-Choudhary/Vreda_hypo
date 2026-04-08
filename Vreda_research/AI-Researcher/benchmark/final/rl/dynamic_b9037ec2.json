@@ -1,0 +1,14 @@
+[
+  {
+    "target": "dynamic_b9037ec2",
+    "instance_id": "dynamic_b9037ec2",
+    "authors": [
+      "AI-Researcher"
+    ],
+    "year": 2025,
+    "url": "",
+    "task1": "Offline Reinforcement Learning with Contrastive Behavioral Representations (CLBR):\nA novel offline RL algorithm that augments Conservative Q-Learning (CQL) with a contrastive\nrepresentation objective. The key innovation is a dual-encoder architecture where positive pairs\nare (state, high-reward action) tuples and negative pairs are (state, low-reward action) tuples,\ndetermined by the offline dataset's return labels. The contrastive loss shapes a behavioral\nembedding space where the Q-function operates, improving generalization to unseen state-action\ncombinations. An adaptive temperature parameter balances conservatism vs. exploration based on\ndataset coverage density. Implement and validate on D4RL locomotion benchmarks:\nhopper-medium-v2, walker2d-medium-v2, halfcheetah-medium-v2. Compare against CQL, IQL,\nand TD3+BC baselines. Report normalized scores per D4RL protocol.",
+    "task2": "",
+    "source_papers": []
+  }
+]

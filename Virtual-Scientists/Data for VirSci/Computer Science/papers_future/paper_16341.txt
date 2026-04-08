@@ -1,0 +1,1 @@
+{'id': 1586954, 'title': "microsoft's protocol documentation program: interoperability testing at scale", 'authors': (None,), 'affiliations': (None,), 'year': (2011,), 'publication_venue': ('Queue - Interoperability',), 'paper_references': ('1067975;1117639;1512643;1550893',), 'abstract': 'A Discussion with Nico Kicillof, Wolfgang Grieskamp and Bob Binder  ', 'citation': 1}

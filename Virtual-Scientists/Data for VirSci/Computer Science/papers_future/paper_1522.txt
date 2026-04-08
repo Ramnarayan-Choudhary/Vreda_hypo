@@ -1,0 +1,1 @@
+{'id': 1503782, 'title': 'testable system administration', 'authors': ('mark burgess',), 'affiliations': ('oslo university college',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('737034;772176;788880;790030;795144;1739462',), 'abstract': 'Models of determinism are changing IT management.  ', 'citation': 1}

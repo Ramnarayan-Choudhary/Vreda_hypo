@@ -1,0 +1,1 @@
+{'id': 441816, 'title': 'reducing coupling', 'authors': ('martin fowler',), 'affiliations': ('-',), 'year': (2001,), 'publication_venue': ('IEEE Software',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 13}

@@ -1,0 +1,1 @@
+{'id': 1543562, 'title': 'shannon wavelet regularization methods for a backward heat equation', 'authors': ('jin-ru wang',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Journal of Computational and Applied Mathematics',), 'paper_references': ('323560',), 'abstract': 'We consider the backward heat equation u"x"x(x,t)=u"t(x,t),-~  ', 'citation': 1}

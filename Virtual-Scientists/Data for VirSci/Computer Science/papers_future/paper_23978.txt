@@ -1,0 +1,1 @@
+{'id': 1609342, 'title': 'the world according to linq', 'authors': ('erik meijer',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Queue - Data',), 'paper_references': (None,), 'abstract': 'Big data is about more than size, and LINQ is more than up to the task.  ', 'citation': 5}

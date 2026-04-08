@@ -1,0 +1,1 @@
+{'id': 737199, 'title': 'introduction', 'authors': ('simon peyton jones',), 'affiliations': ('-',), 'year': (2003,), 'publication_venue': ('Journal of Functional Programming',), 'paper_references': (None,), 'abstract': 'Contents i Preface vii1.1 Program Structure 31.2 The Haskell Kernel 41.3 Values and Types 41.4 Namespaces 5  ', 'citation': 16}

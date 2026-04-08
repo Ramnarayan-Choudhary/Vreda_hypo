@@ -1,0 +1,1 @@
+{'id': 1551286, 'title': 'scalable sql', 'authors': ('michael rys',), 'affiliations': ('microsoft',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('11799;32897;307360',), 'abstract': 'How do large-scale sites and applications remain SQL-based?  ', 'citation': 2}

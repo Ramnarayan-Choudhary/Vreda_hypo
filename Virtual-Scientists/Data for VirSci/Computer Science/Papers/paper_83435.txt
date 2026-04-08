@@ -1,0 +1,1 @@
+{'id': 1853387, 'title': 'eliminating the adoption barrier', 'authors': ('c. krueger',), 'affiliations': ('biglever software',), 'year': (2002,), 'publication_venue': ('IEEE Software',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 27}

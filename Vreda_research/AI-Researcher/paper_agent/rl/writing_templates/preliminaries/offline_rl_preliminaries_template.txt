@@ -1,0 +1,19 @@
+\section{Preliminaries}
+
+\subsection{Markov Decision Process}
+We model the environment as a Markov Decision Process (MDP) $\mathcal{M} = (\mathcal{S}, \mathcal{A}, P, r, \gamma, \rho_0)$, where $\mathcal{S}$ is the state space, $\mathcal{A}$ is the action space, $P: \mathcal{S} \times \mathcal{A} \rightarrow \Delta(\mathcal{S})$ is the transition dynamics, $r: \mathcal{S} \times \mathcal{A} \rightarrow \mathbb{R}$ is the reward function, $\gamma \in (0,1)$ is the discount factor, and $\rho_0$ is the initial state distribution. A policy $\pi: \mathcal{S} \rightarrow \Delta(\mathcal{A})$ maps states to distributions over actions. The objective is to find $\pi^* = \arg\max_\pi J(\pi)$ where $J(\pi) = \mathbb{E}_{\pi}\left[\sum_{t=0}^{\infty} \gamma^t r(s_t, a_t)\right]$.
+
+\subsection{Offline Reinforcement Learning}
+In offline RL, we do not have access to the environment for interaction. Instead, we are given a static dataset $\mathcal{D} = \{(s_i, a_i, r_i, s_i')\}_{i=1}^{N}$ collected by a behavioral policy $\pi_\beta$. The Q-function $Q^\pi(s,a) = \mathbb{E}_\pi\left[\sum_{t=0}^\infty \gamma^t r_{t+k} \mid s_0=s, a_0=a\right]$ satisfies the Bellman equation:
+\begin{equation}
+    Q^\pi(s,a) = r(s,a) + \gamma \mathbb{E}_{s' \sim P(\cdot|s,a), a' \sim \pi(\cdot|s')}[Q^\pi(s',a')]
+\end{equation}
+
+The distributional shift problem arises because $\pi$ may choose actions $a \notin \text{supp}(\pi_\beta(\cdot|s))$, causing bootstrapping errors in Q-estimation to compound.
+
+\subsection{[Additional Background Section if Needed]}
+[Describe any additional concepts needed to understand the method, e.g., contrastive learning, attention mechanisms, Transformer architecture, etc.]
+\begin{equation}
+    [Relevant background equation]
+\end{equation}
+[Explanation of the equation and its relevance to the proposed method.]

@@ -1,0 +1,1 @@
+{'id': 1831196, 'title': 'mobile ip', 'authors': ('c. e. perkins',), 'affiliations': ('-',), 'year': (2002,), 'publication_venue': ('IEEE Communications Magazine - Part Anniversary',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 28}

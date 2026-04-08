@@ -1,0 +1,1 @@
+{'id': 1792715, 'title': 'will massive open online courses change how we teach?', 'authors': ('fred g. martin',), 'affiliations': ('university of massachusetts lowell',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('1724029;1801847',), 'abstract': 'Sharing recent experiences with an online course.  ', 'citation': 9}

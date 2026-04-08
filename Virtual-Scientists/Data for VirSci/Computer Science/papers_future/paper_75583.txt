@@ -1,0 +1,1 @@
+{'id': 1919708, 'title': 'condos and clouds', 'authors': ('pat helland',), 'affiliations': ('salesforce.com',), 'year': (2012,), 'publication_venue': ('Queue - Web Security',), 'paper_references': ('998845;1526990',), 'abstract': 'Constraints in an environment empower the services.  ', 'citation': 1}

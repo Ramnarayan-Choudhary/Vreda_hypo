@@ -1,0 +1,1 @@
+{'id': 1053457, 'title': 'flash storage memory', 'authors': ('adam leventhal',), 'affiliations': ('san francisco, ca',), 'year': (2008,), 'publication_venue': ('Communications of the ACM - Web science',), 'paper_references': (None,), 'abstract': 'Can flash memory become the foundation for a new tier in the storage hierarchy?  ', 'citation': 34}

@@ -1,0 +1,1 @@
+{'id': 1604202, 'title': 'teaching-oriented faculty at research universities', 'authors': ('sigcse teaching-oriented faculty working group',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Developing a well-rounded university through specialization.  ', 'citation': 1}

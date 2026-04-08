@@ -1,0 +1,1 @@
+{'id': 1478156, 'title': 'google adwords and european trademark law', 'authors': ('stefan bechtold',), 'affiliations': ('eth zurich',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Is Google violating trademark law by operating its AdWords system?  ', 'citation': 1}

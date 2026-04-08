@@ -1,0 +1,1 @@
+{'id': 1954341, 'title': 'the evolution of web development for mobile devices', 'authors': ('nicholas c. zakas',), 'affiliations': ('-',), 'year': (2013,), 'publication_venue': ('Queue - Mobile Web Development',), 'paper_references': ('1088202',), 'abstract': 'Building Web sites that perform well on mobile devices remains a challenge.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 1909271, 'title': 'anatomy of a solid-state drive', 'authors': ('michael cornwell',), 'affiliations': ('pure storage',), 'year': (2012,), 'publication_venue': ('Queue - Networks',), 'paper_references': (None,), 'abstract': 'While the ubiquitous SSD shares many features with the hard-disk drive, under the surface they are completely different.  ', 'citation': 3}

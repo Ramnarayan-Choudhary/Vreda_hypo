@@ -1,0 +1,1 @@
+{'id': 1894063, 'title': 'disks from the perspective of a file system', 'authors': ('marshall kirk mckusick',), 'affiliations': ('university of california at berkeley',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Disks lie. And the controllers that run them are partners in crime.  ', 'citation': 2}

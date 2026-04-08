@@ -1,0 +1,1 @@
+{'id': 1541394, 'title': 'an interview with steve furber', 'authors': ('jason fitzpatrick',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Steve Furber, designer of the seminal BBC Microcomputer System and the widely used ARM microprocessor, reflects on his career.  ', 'citation': 1}

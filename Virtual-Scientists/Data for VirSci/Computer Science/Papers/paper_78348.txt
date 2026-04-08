@@ -1,0 +1,1 @@
+{'id': 1768490, 'title': 'a survey of application-layer multicast protocols', 'authors': ('m. hosseini;d. t. ahmed;s. shirmohammadi;n. d. georganas',), 'affiliations': ('-;-;-;-',), 'year': (2007,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 33}

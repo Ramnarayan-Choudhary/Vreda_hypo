@@ -1,0 +1,1 @@
+{'id': 964080, 'title': 'predestination: where do you want to go today?', 'authors': ('john krumm;eric horvitz',), 'affiliations': ('microsoft research;microsoft research',), 'year': (2007,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Predicting driver destinations could help target location-based services.  ', 'citation': 13}

@@ -1,0 +1,1 @@
+{'id': 1959168, 'title': 'max newman: forgotten man of early british computing', 'authors': ('david anderson',), 'affiliations': ('university of portsmouth, u.k.',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('1905900;1919684',), 'abstract': 'Reflections on a significant, yet often overlooked, computing pioneer.  ', 'citation': 1}

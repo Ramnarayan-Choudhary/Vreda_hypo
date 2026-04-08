@@ -1,0 +1,1 @@
+{'id': 1811504, 'title': 'maximal recursive sequences with 3-valued recursive cross-correlation functions (corresp.)', 'authors': ('r. gold',), 'affiliations': ('-',), 'year': (2006,), 'publication_venue': ('IEEE Transactions on Information Theory',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 19}

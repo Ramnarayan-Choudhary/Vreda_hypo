@@ -1,0 +1,1 @@
+{'id': 2001680, 'title': 'what to do about google?', 'authors': ('james grimmelmann',), 'affiliations': ('university of maryland',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Whether it is acting as a conduit, an editor, or an advisor, the search engine should put user interests first.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 1526544, 'title': 'reaching future computer scientists', 'authors': ('patricia morreale;david joiner',), 'affiliations': ('kean university, union, nj;kean university, union, nj',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('1092593;1414069',), 'abstract': 'Think teachers, not students.  ', 'citation': 2}

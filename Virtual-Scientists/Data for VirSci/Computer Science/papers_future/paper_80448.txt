@@ -1,0 +1,1 @@
+{'id': 1944339, 'title': 'making the mobile web faster', 'authors': ('kate matsudaira',), 'affiliations': ('amazon and microsoft',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Mobile performance issues? Fix the back end, not just the client.  ', 'citation': 1}

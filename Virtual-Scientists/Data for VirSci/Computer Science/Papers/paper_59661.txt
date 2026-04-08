@@ -1,0 +1,1 @@
+{'id': 1189159, 'title': 'cyber-physical systems', 'authors': ('wayne wolf',), 'affiliations': ('georgia tech',), 'year': (2009,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Sophisticated control-computing codesign provides unprecedented performance and efficiency levels for cyber-physical systems.  ', 'citation': 16}

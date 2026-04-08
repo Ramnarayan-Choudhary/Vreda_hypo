@@ -1,0 +1,1 @@
+{'id': 803670, 'title': 'social-mobile applications', 'authors': ('ian smith',), 'affiliations': ('intel research seattle',), 'year': (2005,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'For a growing number of mobile users, handhelds primarily have a social function.  ', 'citation': 15}

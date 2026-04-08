@@ -1,0 +1,1 @@
+{'id': 1666827, 'title': 'the hyperdimensional tar pit', 'authors': ('poul-henning kamp',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Make a guess, double the number, and then move to the next larger unit of time.  ', 'citation': 1}

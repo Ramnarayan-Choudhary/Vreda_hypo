@@ -1,0 +1,1 @@
+{'id': 1595824, 'title': 'software industry business models', 'authors': ('karl popp',), 'affiliations': ('sap',), 'year': (2011,), 'publication_venue': ('IEEE Software',), 'paper_references': (None,), 'abstract': "Software companies can leverage successful firms' business and revenue models to create a competitive advantage.  ", 'citation': 1}

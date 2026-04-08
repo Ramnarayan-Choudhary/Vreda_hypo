@@ -1,0 +1,1 @@
+{'id': 1648376, 'title': 'i/o virtualization', 'authors': ('mendel rosenblum;carl waldspurger',), 'affiliations': ('-;-',), 'year': (2011,), 'publication_venue': ('Queue - Virtualization',), 'paper_references': (None,), 'abstract': 'Decoupling a logical device from its physical implementation offers many compelling advantages.  ', 'citation': 2}

@@ -1,0 +1,1 @@
+{'id': 1768440, 'title': 'call admission control in wireless networks: a comprehensive survey', 'authors': ('m. h. ahmed',), 'affiliations': ('-',), 'year': (2005,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 28}

@@ -1,0 +1,1 @@
+{'id': 1864751, 'title': 'a new objective-c runtime: from research to production', 'authors': ('david chisnall',), 'affiliations': ('university of cambridge',), 'year': (2012,), 'publication_venue': ('Queue - Debugging',), 'paper_references': (None,), 'abstract': 'Backward compatibility always trumps new features.  ', 'citation': 2}

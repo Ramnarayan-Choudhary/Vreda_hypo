@@ -1,0 +1,1 @@
+{'id': 1583120, 'title': 'not for all markets', 'authors': ('david alan grier',), 'affiliations': ('george washington university',), 'year': (2011,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Crowdsourcing is one of the more intriguing forms of computation that employs markets.  ', 'citation': 1}

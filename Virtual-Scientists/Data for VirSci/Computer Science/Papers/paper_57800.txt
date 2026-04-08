@@ -1,0 +1,1 @@
+{'id': 1141464, 'title': '(data) structures', 'authors': ('mihai patrascu',), 'affiliations': ('-',), 'year': (2008,), 'publication_venue': ("FOCS '08 Proceedings of the 2008 49th Annual IEEE Symposium on Foundations of Computer Science",), 'paper_references': (None,), 'abstract': 'N/A  ', 'citation': 11}

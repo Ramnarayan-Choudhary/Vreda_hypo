@@ -1,0 +1,34 @@
+[
+  {
+    "target": "dynamic_c5855e0a_idea",
+    "instance_id": "dynamic_c5855e0a_idea",
+    "authors": ["AI-Researcher"],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2101.00797",
+    "task1": "Implement a Frequency-Adaptive GNN that separates low and high frequency spectral signals using learnable gates for node classification on Cora.",
+    "task2": "Implement a Multi-Head Frequency-Aware GNN (MHFAGNN) with adaptive depth control using MADGap metric for node classification.",
+    "source_papers": [
+      {
+        "reference": "Semi-Supervised Classification with Graph Convolutional Networks",
+        "rank": 1,
+        "type": ["methodological"],
+        "justification": "GCN baseline for node classification on Cora/Citeseer datasets.",
+        "usage": "Used as the primary baseline model and dataset source for Cora node classification."
+      },
+      {
+        "reference": "Beyond Low-Frequency Information in Graph Convolutional Networks",
+        "rank": 2,
+        "type": ["methodological"],
+        "justification": "Introduces frequency-aware separation in GNNs, directly inspiring the FA-GNN design.",
+        "usage": "Core methodology for separating low and high frequency graph signals."
+      },
+      {
+        "reference": "Simple and Deep Graph Convolutional Networks",
+        "rank": 3,
+        "type": ["methodological"],
+        "justification": "GCNII addresses over-smoothing with residual connections, informing the adaptive depth control.",
+        "usage": "Used to design the MADGap-based depth control mechanism."
+      }
+    ]
+  }
+]

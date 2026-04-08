@@ -1,0 +1,1 @@
+{'id': 1792716, 'title': 'the politics of "real names"', 'authors': ('danah boyd',), 'affiliations': ('new york university',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('388487',), 'abstract': 'Power, context, and control in networked publics.  ', 'citation': 1}

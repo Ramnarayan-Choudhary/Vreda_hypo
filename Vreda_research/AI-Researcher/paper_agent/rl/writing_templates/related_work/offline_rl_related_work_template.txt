@@ -1,0 +1,18 @@
+\section{Related Work}
+
+\subsection{Offline Reinforcement Learning}
+Offline RL, also known as batch RL \citep{ernst2005tree, riedmiller2005neural}, aims to learn policies from static datasets without environment interaction. Early work established theoretical foundations \citep{precup2000eligibility, munos2003error} but practical performance was limited. Modern deep offline RL methods can be broadly categorized into:
+
+\textbf{Policy constraint methods} restrict the learned policy to stay close to the behavioral policy. BCQ \citep{fujimoto2019off} uses a VAE to model the behavioral distribution and constrains policy actions. BEAR \citep{kumar2019stabilizing} applies maximum mean discrepancy (MMD) constraints. TD3+BC \citep{fujimoto2021minimalist} adds a simple BC regularization term to TD3. These methods are effective but require accurate behavioral distribution estimation.
+
+\textbf{Pessimistic value methods} penalize Q-values for out-of-distribution (OOD) actions. CQL \citep{kumar2020conservative} explicitly minimizes Q-values for OOD actions while maximizing in-distribution values. IQL \citep{kostrikov2021offline} avoids OOD action queries entirely via expectile regression. EDAC \citep{an2021uncertainty} uses an ensemble of Q-functions to estimate epistemic uncertainty.
+
+\textbf{Sequence modeling methods} frame offline RL as a supervised sequence prediction problem. Decision Transformer \citep{chen2021decision} and Trajectory Transformer \citep{janner2021offline} condition on return-to-go to generate action sequences. While scalable, these methods may struggle with stitching suboptimal trajectories.
+
+[Method's Name] differs from prior work in that [explain the key distinction — how your approach avoids the limitations of the above categories].
+
+\subsection{[Related Area 2, e.g., Representation Learning for RL]}
+Representation learning has been extensively studied in online RL \citep{laskin2020curl, schwarzer2021data} to improve sample efficiency. [Describe relevant representation learning approaches]. In offline RL, [describe how representation learning has been applied, e.g., OPAL, SPOT, etc.]. Our work is related to these efforts but [describe the key difference — what makes your representation learning component novel for offline RL].
+
+\subsection{[Related Area 3, e.g., Conservative Policy Optimization]}
+[Describe additional related work relevant to specific technical contributions. For example, if using contrastive learning, discuss contrastive approaches in RL. If using ensemble methods, discuss prior ensemble work.] [Method's Name] [explain how it relates to and differs from this line of work].

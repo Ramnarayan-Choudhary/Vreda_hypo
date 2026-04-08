@@ -1,0 +1,1 @@
+{'id': 1768438, 'title': 'broadband communications via high-altitude platforms: a survey', 'authors': ('s. karapantazis;f. pavlidou',), 'affiliations': ('-;-',), 'year': (2005,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 13}

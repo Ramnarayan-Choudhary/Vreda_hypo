@@ -1,0 +1,1 @@
+{'id': 438430, 'title': 'issues in emerging 4g wireless networks', 'authors': ('upkar varshney;radhika jain',), 'affiliations': ('-;-',), 'year': (2001,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': '4G wireless networks support global roaming across multiple wireless and mobile networks.  ', 'citation': 27}

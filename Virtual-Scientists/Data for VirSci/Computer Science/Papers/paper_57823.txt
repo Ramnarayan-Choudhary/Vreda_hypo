@@ -1,0 +1,1 @@
+{'id': 1141529, 'title': 'multi-unit auctions with budget limits', 'authors': ('shahar dobzinski;ron lavi;noam nisan',), 'affiliations': ('-;-;-',), 'year': (2008,), 'publication_venue': ("FOCS '08 Proceedings of the 2008 49th Annual IEEE Symposium on Foundations of Computer Science",), 'paper_references': (None,), 'abstract': 'N/A  ', 'citation': 23}

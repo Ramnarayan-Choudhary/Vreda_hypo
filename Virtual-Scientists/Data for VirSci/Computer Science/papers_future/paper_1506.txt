@@ -1,0 +1,1 @@
+{'id': 1503751, 'title': 'the growing harm of not teaching malware', 'authors': ('george ledin, jr.',), 'affiliations': ('sonoma state university',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Revisiting the need to educate professionals to defend against malware in its various guises.  ', 'citation': 3}

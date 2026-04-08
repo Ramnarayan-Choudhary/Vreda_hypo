@@ -1,0 +1,1 @@
+{'id': 438419, 'title': 'cots-based systems top 10 list', 'authors': ('victor r. basili;barry boehm',), 'affiliations': ('-;-',), 'year': (2001,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'This list offers hypotheses for examining CBS project decisions in light of empirical data samples.  ', 'citation': 30}

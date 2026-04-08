@@ -1,0 +1,1 @@
+{'id': 721115, 'title': 'who needs an architect?', 'authors': ('martin fowler',), 'affiliations': ('-',), 'year': (2003,), 'publication_venue': ('IEEE Software',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 17}

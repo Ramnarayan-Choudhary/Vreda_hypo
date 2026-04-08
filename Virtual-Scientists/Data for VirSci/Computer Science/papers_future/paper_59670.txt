@@ -1,0 +1,1 @@
+{'id': 1843261, 'title': 'openflow: a radical new idea in networking', 'authors': ('thomas a. limoncelli',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Queue - Performance',), 'paper_references': (None,), 'abstract': 'An open standard that enables software-defined networking  ', 'citation': 1}

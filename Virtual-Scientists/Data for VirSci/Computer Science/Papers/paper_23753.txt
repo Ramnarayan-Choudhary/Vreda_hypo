@@ -1,0 +1,1 @@
+{'id': 760958, 'title': 'introduction to bioinformatics', 'authors': ('arthur m. lesk',), 'affiliations': ('-',), 'year': (2002,), 'publication_venue': ('Introduction to Bioinformatics',), 'paper_references': (None,), 'abstract': 'This textbook is a solid introduction to the science of Bioinformatics, an integration of computing skills and biological methods.  ', 'citation': 33}

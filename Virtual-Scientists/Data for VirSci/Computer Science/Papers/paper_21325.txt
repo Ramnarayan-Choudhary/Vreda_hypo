@@ -1,0 +1,1 @@
+{'id': 735989, 'title': 'emotional design', 'authors': ('donald a. norman',), 'affiliations': ('-',), 'year': (2004,), 'publication_venue': ('Ubiquity',), 'paper_references': (None,), 'abstract': 'Beauty and brains, pleasure and usability go hand-in-hand in good design.  ', 'citation': 18}

@@ -1,0 +1,1 @@
+{'id': 1988009, 'title': "there's just no getting around it: you're building a distributed system", 'authors': ('mark cavage',), 'affiliations': ('-',), 'year': (2013,), 'publication_venue': ('Queue - Storage',), 'paper_references': ('963669;989488;998845;1130292',), 'abstract': 'Building a distributed system requires a methodical approach to requirements.  ', 'citation': 2}

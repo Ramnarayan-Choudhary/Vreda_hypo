@@ -1,0 +1,1 @@
+{'id': 1082157, 'title': 'green computing', 'authors': ('patrick kurp',), 'affiliations': ('bellevue, wa',), 'year': (2008,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Are you ready for a personal energy meter?  ', 'citation': 12}

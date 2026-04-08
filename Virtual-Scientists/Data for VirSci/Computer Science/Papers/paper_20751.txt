@@ -1,0 +1,1 @@
+{'id': 730794, 'title': 'wireless location privacy protection', 'authors': ('bill schilit;jason hong;marco gruteser',), 'affiliations': ('-;-;-',), 'year': (2003,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Positioning technologies have the potential to intrude on personal privacy.  ', 'citation': 16}

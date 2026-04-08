@@ -1,0 +1,14 @@
+[
+  {
+    "target": "dynamic_a5993a03",
+    "instance_id": "dynamic_a5993a03",
+    "authors": [
+      "AI-Researcher"
+    ],
+    "year": 2025,
+    "url": "",
+    "task1": "Topology-Adaptive Masked Graph Autoencoder (TAGMA):\n\nA novel self-supervised graph representation learning method that extends GraphMAE with three innovations:\n\n1. DEGREE-ADAPTIVE MASKING: Replace GraphMAE's uniform random masking with a topology-aware masking scheduler. Each node v receives a masking probability proportional to its normalized log-degree: mask_prob(v) = clip(base_ratio * log(deg(v)+1) / log(max_deg+1), 0.1, 0.9). Hub nodes (high degree) are masked more aggressively because their features are more structurally important \u2014 forcing the encoder to learn richer structural representations. Peripheral nodes are masked less to preserve weak signal.\n\n2. DUAL RECONSTRUCTION: Alongside GraphMAE's feature reconstruction loss (scaled cosine error between decoded and original node features), add a spectral reconstruction loss. Compute the normalized graph Laplacian L = I - D^{-1/2} A D^{-1/2}, then the target for masked node v is its smoothed signal: x_smooth_v = (I - alpha*L) x_v. The spectral loss is MSE between decoded representation and x_smooth with alpha=0.5. This injects structural topology into the reconstruction objective.\n\n3. SPECTRAL CONTRASTIVE REGULARIZATION: Use the top-k eigenvectors of L to cluster nodes into spectral communities. Add an InfoNCE-style contrastive loss that pulls together (positive pair) representations of nodes in the same spectral cluster and pushes apart (negative pair) nodes from different spectral clusters. This adds topology-level inductive bias without requiring data augmentation.\n\nDatasets: Cora, Citeseer, PubMed (standard node classification benchmarks, load from PyG Planetoid).\nBaselines: GraphMAE, DGI, MVGRL, BGRL, CCA-SSG, GCN, GAT.\nMetric: Node classification accuracy (%) using linear evaluation protocol (freeze encoder, train linear classifier, report mean +/- std over 20 random seeds).\nImplementation: Build on GraphMAE codebase in /workplace/dataset_candidate/GraphMAE. All dependencies available via torch_geometric, ",
+    "task2": "",
+    "source_papers": []
+  }
+]

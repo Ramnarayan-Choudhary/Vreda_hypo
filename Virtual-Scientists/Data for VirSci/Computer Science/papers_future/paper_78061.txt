@@ -1,0 +1,1 @@
+{'id': 1931577, 'title': 'cherishing ambiguity', 'authors': ('neil maiden',), 'affiliations': ('city university london',), 'year': (2012,), 'publication_venue': ('IEEE Software',), 'paper_references': (None,), 'abstract': "Ambiguity in requirements isn't always a bad thing. In the right hands, it can be positively useful.  ", 'citation': 1}

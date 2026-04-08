@@ -1,0 +1,1 @@
+{'id': 1794765, 'title': 'technically speaking: all a-twitter', 'authors': ('p. mcfedries',), 'affiliations': ('-',), 'year': (2007,), 'publication_venue': ('IEEE Spectrum',), 'paper_references': (None,), 'abstract': 'Reports on the world of blogging - and its ramifications for social networking.  ', 'citation': 14}

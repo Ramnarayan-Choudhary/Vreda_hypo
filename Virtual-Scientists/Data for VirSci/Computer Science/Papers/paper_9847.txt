@@ -1,0 +1,1 @@
+{'id': 451741, 'title': 'drm and privacy', 'authors': ('julie e. cohen',), 'affiliations': ('georgetown university law center, washington, dc',), 'year': (2003,), 'publication_venue': ('Communications of the ACM - Digital rights management',), 'paper_references': (None,), 'abstract': 'How should the law respond to DRM restrictions that invade user privacy?  ', 'citation': 18}

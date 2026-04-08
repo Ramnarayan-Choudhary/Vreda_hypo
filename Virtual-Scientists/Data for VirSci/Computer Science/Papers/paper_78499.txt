@@ -1,0 +1,1 @@
+{'id': 1769692, 'title': 'qos in mobile a hoc networks', 'authors': ('p. mohapatra;jian li;chao gui',), 'affiliations': ('university of california;-;-',), 'year': (2003,), 'publication_venue': ('IEEE Wireless Communications',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 28}

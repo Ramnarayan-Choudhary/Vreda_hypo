@@ -1,0 +1,1 @@
+{'id': 441918, 'title': "guest editors' introduction: initiating software product lines", 'authors': ('john d. mcgregor;linda m. northrop;salah jarrad;klaus pohl',), 'affiliations': ('-;-;-;-',), 'year': (2002,), 'publication_venue': ('IEEE Software',), 'paper_references': ('317088;341876;556687',), 'abstract': 'First Page of the Article  ', 'citation': 13}

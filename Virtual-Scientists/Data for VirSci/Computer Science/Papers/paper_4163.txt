@@ -1,0 +1,1 @@
+{'id': 349182, 'title': 'the subversion project: buiding a better cvs', 'authors': ('ben collins-sussman',), 'affiliations': ('-',), 'year': (2002,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'A kinder, gentler versioning system.  ', 'citation': 11}

@@ -1,0 +1,1 @@
+{'id': 436598, 'title': "guest editors' introduction: large-format displays", 'authors': ('thomas funkhouser;kai li',), 'affiliations': ('-;-',), 'year': (2000,), 'publication_venue': ('IEEE Computer Graphics and Applications',), 'paper_references': ('244297',), 'abstract': 'First Page of the Article  ', 'citation': 23}

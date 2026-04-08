@@ -1,0 +1,1 @@
+{'id': 1586156, 'title': "in praise of 'wilkes, wheeler, and gill'", 'authors': ('martin campbell-kelly',), 'affiliations': ('university of warwick',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Reflections on the first textbook on programming.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 1724026, 'title': 'programming goes back to school', 'authors': ('alexander repenning',), 'affiliations': ('university of colorado',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('619863;1224833;1721514',), 'abstract': 'Broadening participation by integrating game design into middle school curricula.  ', 'citation': 5}

@@ -1,0 +1,1 @@
+{'id': 1768495, 'title': 'a survey of security issues in wireless sensor networks', 'authors': ('yong wang;g. attebury;b. ramamurthy',), 'affiliations': ('-;-;-',), 'year': (2006,), 'publication_venue': ('IEEE Communications Surveys & Tutorials',), 'paper_references': (None,), 'abstract': 'First Page of the Article  ', 'citation': 39}

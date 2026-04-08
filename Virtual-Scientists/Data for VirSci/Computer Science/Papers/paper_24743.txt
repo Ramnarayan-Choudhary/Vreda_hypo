@@ -1,0 +1,1 @@
+{'id': 767106, 'title': 'biasing effects in schedulability measures', 'authors': ('enrico bini;giorgio c. buttazzo',), 'affiliations': ('scuola superiore s. anna;university of pavia',), 'year': (2004,), 'publication_venue': ("ECRTS '04 Proceedings of the 16th Euromicro Conference on Real-Time Systems",), 'paper_references': (None,), 'abstract': 'mess-prog  ', 'citation': 19}

@@ -1,0 +1,1 @@
+{'id': 1589223, 'title': 'the kinect digital out-of-box experience', 'authors': ('john solaro',), 'affiliations': ('microsoft',), 'year': (2011,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'A great OOBE is vital to the success of a consumer electronic device, both for experience and business reasons.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 1053447, 'title': 'cloud computing', 'authors': ('brian hayes',), 'affiliations': ('-',), 'year': (2008,), 'publication_venue': ('Communications of the ACM - Web science',), 'paper_references': (None,), 'abstract': 'As software migrates from local PCs to distant Internet servers, users and developers alike go along for the ride.  ', 'citation': 72}

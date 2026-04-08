@@ -1,0 +1,1 @@
+{'id': 1693480, 'title': 'the openrisc processor: open hardware and linux', 'authors': ('james tandon',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Open-source hardware is now ready for prime time.  ', 'citation': 1}

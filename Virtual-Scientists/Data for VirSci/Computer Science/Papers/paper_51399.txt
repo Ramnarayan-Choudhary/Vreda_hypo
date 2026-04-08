@@ -1,0 +1,1 @@
+{'id': 1034485, 'title': 'taking online maps down to street level', 'authors': ('luc vincent',), 'affiliations': ('google',), 'year': (2007,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'StreetView enables simple navigation between street-level images without losing the map concept.  ', 'citation': 11}

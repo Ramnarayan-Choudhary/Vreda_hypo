@@ -1,0 +1,1 @@
+{'id': 448801, 'title': 'a statistical approach to the spam problem', 'authors': ('gary robinson',), 'affiliations': ('-',), 'year': (2003,), 'publication_venue': ('Linux Journal',), 'paper_references': (None,), 'abstract': 'Can mathematics tell spam apart from legitimate mail? Find out which approaches work best in real-world tests.  ', 'citation': 26}

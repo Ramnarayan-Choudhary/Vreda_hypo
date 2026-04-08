@@ -1,0 +1,1 @@
+{'id': 1573178, 'title': 'the pain of implementing linq providers', 'authors': ('oren eini',), 'affiliations': ('hibernating rhinos ltd',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': "It's no easy task for NoSQL.  ", 'citation': 4}

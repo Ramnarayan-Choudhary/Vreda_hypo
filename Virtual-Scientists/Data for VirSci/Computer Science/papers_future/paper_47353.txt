@@ -1,0 +1,1 @@
+{'id': 1724029, 'title': 'crossing the software education chasm', 'authors': ('armando fox;david patterson',), 'affiliations': ('uc berkeley;uc berkeley',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('797993;1085671;1636259;1648212',), 'abstract': 'An Agile approach that exploits cloud computing.  ', 'citation': 7}

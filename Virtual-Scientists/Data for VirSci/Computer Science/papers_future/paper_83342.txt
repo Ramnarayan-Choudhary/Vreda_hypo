@@ -1,0 +1,1 @@
+{'id': 1959166, 'title': "'small data' enabled prediction of obama's win, say economists", 'authors': ('paul hyman',), 'affiliations': ('great neck, ny',), 'year': (2013,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': '"Big data" from crowdsourcing resulted in more complex predictions.  ', 'citation': 1}

@@ -1,0 +1,1 @@
+{'id': 766251, 'title': 'embedded system security', 'authors': ('philip koopman',), 'affiliations': ('carnegie mellon university',), 'year': (2004,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Security for embedded systems involves issues beyond those problems currently being addressed for enterprise and desktop computing.  ', 'citation': 11}

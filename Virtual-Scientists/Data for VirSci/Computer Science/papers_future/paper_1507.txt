@@ -1,0 +1,1 @@
+{'id': 1503753, 'title': 'technology, conferences, and community', 'authors': ('jonathan grudin',), 'affiliations': ('microsoft research in redmond, wa',), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('1172769;1198371',), 'abstract': 'Considering the impact and implications of changes in scholarly communication.  ', 'citation': 2}

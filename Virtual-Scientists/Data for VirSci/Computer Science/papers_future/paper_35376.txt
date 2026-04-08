@@ -1,0 +1,1 @@
+{'id': 1643897, 'title': 'the media: a terrorist tool or a silent ally?', 'authors': ('chaditsa poulatova',), 'affiliations': ('-',), 'year': (2011,), 'publication_venue': ("EISIC '11 Proceedings of the 2011 European Intelligence and Security Informatics Conference",), 'paper_references': (None,), 'abstract': 'the extended abstract is attached in the pdf format  ', 'citation': 1}

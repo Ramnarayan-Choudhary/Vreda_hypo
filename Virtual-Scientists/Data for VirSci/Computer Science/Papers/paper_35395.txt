@@ -1,0 +1,1 @@
+{'id': 848043, 'title': 'the unspoken revolution in software engineering', 'authors': ('bertrand meyer',), 'affiliations': ('eth zurich',), 'year': (2006,), 'publication_venue': ('Computer',), 'paper_references': (None,), 'abstract': 'Software professionals must adapt to the new reality of offshore outsourcing.  ', 'citation': 13}

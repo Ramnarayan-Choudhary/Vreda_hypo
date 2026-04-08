@@ -1,0 +1,1 @@
+{'id': 436628, 'title': 'harnessing natural textures for multivariate visualization', 'authors': ('victoria interrante',), 'affiliations': ('-',), 'year': (2000,), 'publication_venue': ('IEEE Computer Graphics and Applications',), 'paper_references': ('28144;150528;181348;221107;259620;316778;323243;434539;635735',), 'abstract': 'First Page of the Article  ', 'citation': 17}

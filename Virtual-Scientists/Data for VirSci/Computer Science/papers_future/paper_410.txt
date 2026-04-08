@@ -1,0 +1,1 @@
+{'id': 1478160, 'title': 'ux design and agile: a natural fit?', 'authors': (None,), 'affiliations': (None,), 'year': (2011,), 'publication_venue': ('Communications of the ACM',), 'paper_references': (None,), 'abstract': 'Talking with Julian Gosper, Jean-Luc Agathos, Richard Rutter, and Terry Coatta.  ', 'citation': 1}

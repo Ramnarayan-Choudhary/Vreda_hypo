@@ -1,0 +1,1 @@
+{'id': 1894054, 'title': 'software on mars', 'authors': ('gregory goth',), 'affiliations': ('oakville, ct',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('8153;954340;992534',), 'abstract': 'With the AEGIS system, the Mars Exploration Rovers can autonomously select, capture, and analyze images using onboard logic.  ', 'citation': 1}

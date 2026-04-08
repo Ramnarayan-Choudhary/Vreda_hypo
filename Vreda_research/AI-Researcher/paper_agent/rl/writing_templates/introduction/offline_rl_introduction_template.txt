@@ -1,0 +1,24 @@
+\section{Introduction}
+
+Reinforcement learning (RL) has demonstrated remarkable success across a wide range of sequential decision-making tasks \citep{mnih2015human, silver2016mastering}. However, most RL algorithms require active environment interaction during training, which is prohibitively expensive or dangerous in real-world domains such as [domain examples: robotics, healthcare, autonomous driving]. \textit{Offline RL} \citep{levine2020offline} addresses this by learning policies entirely from pre-collected datasets, enabling the deployment of RL in settings where online data collection is infeasible.
+
+The key challenge in offline RL is \textit{distribution shift}: the learned policy may query state-action pairs outside the support of the behavioral dataset, leading to unreliable Q-function estimates and catastrophic policy degradation \citep{fujimoto2019off}. Existing approaches mitigate this through either explicit policy constraints \citep{fujimoto2019off, wu2019behavior} or pessimistic value estimation \citep{kumar2020conservative, kostrikov2021offline}. While effective, these methods often [describe the shared limitation: over-conservatism, poor representation quality, sensitivity to dataset quality, etc.].
+
+In this paper, we propose \textbf{[Method's Name]} ([acronym], if applicable), a novel offline RL algorithm that addresses [specific limitation] by [briefly describe the key innovation]. Our method builds on [prior work] but introduces [key technical contribution] to [achieve specific goal]. The central insight is that [state the key insight in one sentence].
+
+Specifically, [Method's Name] consists of [number] key components:
+\begin{itemize}
+    \item \textbf{[Component 1]}: [One-sentence description of what it does and why it helps].
+    \item \textbf{[Component 2]}: [One-sentence description of what it does and why it helps].
+    \item \textbf{[Component 3]}: [One-sentence description of what it does and why it helps].
+\end{itemize}
+
+We theoretically show that [state the theoretical guarantee: e.g., "our method provides a policy improvement bound under mild assumptions"]. Empirically, we evaluate [Method's Name] on [environments] across [dataset types] and demonstrate that it [summarize empirical outcome: "consistently outperforms state-of-the-art offline RL methods, achieving X% average improvement over the strongest baseline"].
+
+Our contributions are summarized as follows:
+\begin{itemize}
+    \item We identify [the problem or gap] and propose [Method's Name] to address it.
+    \item We introduce [key technical novelty], which [explain what it achieves].
+    \item We provide a theoretical analysis showing [main theoretical result].
+    \item We conduct extensive experiments on [benchmarks], demonstrating [key empirical finding].
+\end{itemize}

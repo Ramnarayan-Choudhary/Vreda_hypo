@@ -1,0 +1,1 @@
+{'id': 1724031, 'title': 'idempotence is not a medical condition', 'authors': ('pat helland',), 'affiliations': ('-',), 'year': (2012,), 'publication_venue': ('Communications of the ACM',), 'paper_references': ('402330',), 'abstract': "Messages may be retried. Idempotence means that's OK.  ", 'citation': 1}

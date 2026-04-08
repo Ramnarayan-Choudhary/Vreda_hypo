@@ -1,0 +1,1 @@
+{'id': 849902, 'title': 'making computer science minority-friendly', 'authors': ('roli varma',), 'affiliations': ('-',), 'year': (2006,), 'publication_venue': ('Communications of the ACM - Next-generation cyber forensics',), 'paper_references': ('432762',), 'abstract': 'Computer science programs neglect diverse student needs.  ', 'citation': 11}
